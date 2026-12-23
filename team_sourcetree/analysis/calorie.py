@@ -1,5 +1,6 @@
 # 활동칼로리 담당: 팀장 (네 명 팀이면 팀원 D)
 # 이 파일만 고칩니다. 다른 사람 파일은 열어 보기만 합니다.
+import pandas as pd
 
 
 def calorie_summary(df):
@@ -9,8 +10,14 @@ def calorie_summary(df):
     # 💡 힌트: df["걸음수"].corr(df["활동칼로리"]) 는 -1~1 사이 숫자. 1에 가까우면 같이 커진다
 
     # ① 평균 활동칼로리를 mean_kcal 에 담는다
-    
+    mean_kcal = df["활동칼로리"].mean()
     # ② 걸음수와 활동칼로리의 상관계수를 r 에 담는다
-    
+    r = df["걸음수"].corr(df["활동칼로리"])
     # ③ 문장으로 만들어 돌려준다 (소수 두 자리는 :.2f)
-    return None  # 다 만들면 이 줄은 지운다
+    return f"평균 활동칼로리 {mean_kcal:,.0f}kcal, 걸음수와의 상관계수 {r:.2f}"
+
+
+def calorie_extra(df):
+    """추가 분석: 1,000걸음마다 쓰는 활동칼로리를 구한다"""
+    # ✋ 노션 「추가 분석 코드 붙여 넣기」의 코드를 이 아래 줄 자리에 붙여 넣는다
+    return None  # 붙여 넣을 때 이 줄을 지우고 그 자리에 넣는다
