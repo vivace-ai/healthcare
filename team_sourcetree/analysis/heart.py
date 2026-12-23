@@ -1,5 +1,6 @@
 # 심박 담당: 팀원 C
 # 이 파일만 고칩니다. 다른 사람 파일은 열어 보기만 합니다.
+import pandas as pd
 
 
 def heart_summary(df):
@@ -9,8 +10,14 @@ def heart_summary(df):
     # 💡 힌트: .nlargest(3) 은 큰 값 3개를 고른다 / .index 로 번호만 꺼낸다 / ", ".join(...)
 
     # ① 평균 안정심박을 mean_hr 에 담는다
-    
+    mean_hr = df["안정심박"].mean()
     # ② 사람별 평균 심박이 가장 높은 3명을 top3 에 담는다
-    
+    top3 = df.groupby("번호")["안정심박"].mean().nlargest(3)
     # ③ 문장으로 만들어 돌려준다
-    return None  # 다 만들면 이 줄은 지운다
+    return f"평균 안정심박 {mean_hr:.1f}회, 살펴볼 사람은 {', '.join(top3.index)}"
+
+
+def heart_extra(df):
+    """추가 분석: 연령대별 평균 안정심박을 비교한다"""
+    # ✋ 노션 「추가 분석 코드 붙여 넣기」의 코드를 이 아래 줄 자리에 붙여 넣는다
+    return None  # 붙여 넣을 때 이 줄을 지우고 그 자리에 넣는다

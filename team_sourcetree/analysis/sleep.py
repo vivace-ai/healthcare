@@ -1,5 +1,6 @@
 # 수면 담당: 팀원 B
 # 이 파일만 고칩니다. 다른 사람 파일은 열어 보기만 합니다.
+import pandas as pd
 
 
 def sleep_summary(df):
@@ -9,8 +10,14 @@ def sleep_summary(df):
     # 💡 힌트: True 는 1, False 는 0 으로 계산되므로 (df["수면시간"] < 6).mean() 이 곧 비율이다
 
     # ① 평균 수면시간을 mean_sleep 에 담는다
-    
+    mean_sleep = df["수면시간"].mean()
     # ② 6시간 미만인 날의 비율(%)을 short_pct 에 담는다
-    
+    short_pct = (df["수면시간"] < 6).mean() * 100
     # ③ 문장으로 만들어 돌려준다 (소수 한 자리는 :.1f)
-    return None  # 다 만들면 이 줄은 지운다
+    return f"평균 수면 {mean_sleep:.1f}시간, 6시간 미만으로 잔 날은 {short_pct:.1f}%"
+
+
+def sleep_extra(df):
+    """추가 분석: 사람별 평균 수면시간을 구간으로 나눠 몇 명씩인지 센다"""
+    # ✋ 노션 「추가 분석 코드 붙여 넣기」의 코드를 이 아래 줄 자리에 붙여 넣는다
+    return None  # 붙여 넣을 때 이 줄을 지우고 그 자리에 넣는다
