@@ -2,7 +2,7 @@
 
 | 파일 | 내용 |
 |---|---|
-| `guide.md` | 오늘 수업 안내: 배포 전에 고칠 세 가지, Render 배포, 무료 서버의 한계, Streamlit |
+| `guide.md` | 오늘 수업 안내: 배포 전에 고칠 네 가지, Render 배포, 무료 서버의 한계, Streamlit |
 | `practice.md` | 실습지: 배포 전후 비교, 실제 배포, 사라지는 파일 확인, Streamlit 올리기, 확인 문제 |
 | `deploy_api/main.py` | **올릴 API.** 1월 12일 `01_products_db.py`를 배포할 수 있게 고친 것 |
 | `deploy_api/requirements.txt` | 배포 서버가 깔 것 |
